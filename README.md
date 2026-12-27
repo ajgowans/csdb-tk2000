@@ -4,7 +4,7 @@ Collection of 86 TK2000 disk images for MiSTer.
 
 **Review collection.** Held back from the initial Update All selection.
 
-[CSDB on Internet Archive](https://archive.org/details/csdb) hosts the software. The CSV lists each file, installation path, size and MD5 checksum.
+[CSDB on Internet Archive](https://archive.org/details/mister-csdb) hosts the software. The CSV lists each file, installation path, size and MD5 checksum.
 
 ### Installation
 
